@@ -1,0 +1,8 @@
+{
+  "name": "paramov-alert-api",
+  "version": "1.0.0",
+  "description": "Vercel serverless SMTP alert endpoint for Paramov Patient Monitor",
+  "dependencies": {
+    "nodemailer": "^6.9.13"
+  }
+}
